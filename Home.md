@@ -1,3 +1,5 @@
+
+***
 Configuration Server
 1. https://cloud.spring.io/spring-cloud-config/multi/multi__spring_cloud_config_server.html
 2. https://www.vaultproject.io/
@@ -21,3 +23,6 @@ Application logging
 1. ELK log ที่ Programmer เขียนเข้ามา
 ***
 Microservice เน้นที่การออกแบบ
+***
+Access token --> JWT, OATH2  เอาไว้ตรวจสอบว่ามีสิทธ์เข้าหรือไม่
+***
