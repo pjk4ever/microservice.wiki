@@ -6,5 +6,5 @@ https://kubernetes.io/docs/concepts/configuration/configmap/
 
 Service Integration test
 
-https://playwright.dev/
-https://www.cypress.io/
+1. https://playwright.dev/
+2. https://www.cypress.io/
