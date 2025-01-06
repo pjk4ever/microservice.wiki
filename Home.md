@@ -23,6 +23,5 @@ Application logging
 1. ELK log ที่ Programmer เขียนเข้ามา
 ***
 Microservice เน้นที่การออกแบบ
-***
 Access token --> JWT, OATH2  เอาไว้ตรวจสอบว่ามีสิทธ์เข้าหรือไม่
 ***
