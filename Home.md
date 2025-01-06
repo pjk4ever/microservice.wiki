@@ -19,3 +19,5 @@ Audit Logging
 
 Application logging
 1. ELK log ที่ Programmer เขียนเข้ามา
+***
+Microservice เน้นที่การออกแบบ
