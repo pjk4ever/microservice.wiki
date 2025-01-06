@@ -10,3 +10,12 @@ Service Integration test
 
 Distributes Tracing
 1. https://zipkin.io/
+
+Application Metric
+1. Grafana
+
+Audit Logging
+1. stop/ start/ restart
+
+Application logging
+1. ELK log ที่ Programmer เขียนเข้ามา
