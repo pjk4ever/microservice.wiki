@@ -30,3 +30,4 @@ Service discovery (load balancer) --> Eureka
 1. https://cloud.spring.io/spring-cloud-netflix/reference/html/
 2. https://coredns.io/  --> kubernates  
 ***
+minikube
