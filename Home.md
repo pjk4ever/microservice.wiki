@@ -7,3 +7,6 @@ Configuration Server
 Service Integration test
 1. https://playwright.dev/
 2. https://www.cypress.io/
+
+Distributes Tracing
+1. https://zipkin.io/
