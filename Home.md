@@ -27,4 +27,6 @@ Microservice เน้นที่การออกแบบ
 Access token --> JWT, OATH2  เอาไว้ตรวจสอบว่ามีสิทธ์เข้าหรือไม่
 
 Service discovery (load balancer) --> Eureka
+1. https://cloud.spring.io/spring-cloud-netflix/reference/html/
+2. https://coredns.io/  --> kubernates  
 ***
